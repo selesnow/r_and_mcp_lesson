@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "r-gsheets": {
+      "command": "Rscript",
+      "args": ["-e", "mcptools::mcp_server(tools='G:/Мой диск/R/1 Projects/Урок по работе с MCP серверами/gs-tools.R')"],
+      "env": {
+        "GOOGLE_SERVICE_ACCOUNT_JSON": "G:/Мой диск/R/1 Projects/Урок по работе с MCP серверами/service.json",
+		    "R_LIBS_USER": "C:/Users/User/AppData/Local/R/win-library/4.4"
+      }
+    }
+  }
+}
